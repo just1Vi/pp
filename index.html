@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Правильное питание — статьи и гиды</title>
+	<meta name="description" content="Полноценный справочник по правильному питанию для всех групп людей: спортсмены, беременные, дети, пожилые, вегетарианцы и др.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/styles.css">
+	<base href="./">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="logo" href="./">Правильное питание</a>
+			<nav class="main-nav" aria-label="Разделы">
+				<ul class="nav-list">
+					<li><a href="./">Статьи</a></li>
+					<li><a href="#about" class="muted" aria-disabled="true">О проекте</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="site-main container">
+		<aside class="sidebar" aria-label="Реклама Альфа-Банк">
+			<a class="ad-vertical" href="https://alfabank.ru/?ref=YOUR_CODE" target="_blank" rel="nofollow noopener" aria-label="Альфа-Банк — открыть по ссылке">
+				<img class="ad-image" src="images/ad-vertical.png" alt="Альфа‑Банк — Премиальная карта">
+			</a>
+		</aside>
+
+		<section class="content">
+			<div class="filters">
+				<div class="filters__title">Категории</div>
+				<div class="filter-chips" id="categoryChips" role="tablist" aria-label="Фильтр по категориям"></div>
+			</div>
+
+			<section id="articlesGrid" class="articles-grid" aria-live="polite"></section>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div>© 2025 Правильное питание. Образовательный проект.</div>
+			<div class="footer-links">
+				<a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+			</div>
+		</div>
+	</footer>
+
+	<script src="assets/js/main.js" defer></script>
+</body>
+</html>
