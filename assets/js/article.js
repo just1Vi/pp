@@ -49,7 +49,6 @@
 		content.className = 'article-content';
 
 		a.content.forEach((p, idx) => {
-			if (idx === 2) content.appendChild(inlineBanner());
 			const el = document.createElement('p');
 			el.textContent = p;
 			content.appendChild(el);
@@ -57,6 +56,7 @@
 
 		wrap.appendChild(head);
 		wrap.appendChild(content);
+		wrap.appendChild(inlineBanner());
 		root.appendChild(wrap);
 		document.title = `${a.title} — Правильное питание`;
 	}
