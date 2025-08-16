@@ -43,14 +43,12 @@
 		const cat = document.createElement('div'); cat.className = 'article-category'; cat.textContent = a.category;
 		const h1 = document.createElement('h1'); h1.className = 'article-title'; h1.textContent = a.title;
 		const sub = document.createElement('p'); sub.className = 'article-subtitle'; sub.textContent = a.subtitle;
-		const meta = document.createElement('div'); meta.className = 'article-meta'; meta.textContent = formatDate(a.date);
-		head.appendChild(cat); head.appendChild(h1); head.appendChild(sub); head.appendChild(meta);
+		head.appendChild(cat); head.appendChild(h1); head.appendChild(sub);
 
 		const content = document.createElement('div');
 		content.className = 'article-content';
 
 		a.content.forEach((p, idx) => {
-			if (idx === 2) content.appendChild(inlineBanner());
 			const el = document.createElement('p');
 			el.textContent = p;
 			content.appendChild(el);
@@ -58,6 +56,7 @@
 
 		wrap.appendChild(head);
 		wrap.appendChild(content);
+		wrap.appendChild(inlineBanner());
 		root.appendChild(wrap);
 		document.title = `${a.title} — Правильное питание`;
 	}

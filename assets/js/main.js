@@ -50,14 +50,9 @@
 		sub.className = 'article-card__subtitle';
 		sub.textContent = article.subtitle;
 
-		const meta = document.createElement('div');
-		meta.className = 'article-card__meta';
-		meta.textContent = formatDate(article.date);
-
 		body.appendChild(cat);
 		body.appendChild(h3);
 		body.appendChild(sub);
-		body.appendChild(meta);
 
 		link.appendChild(body);
 		card.appendChild(link);
@@ -139,10 +134,10 @@
 		try {
 			const files = await loadManifest();
 			const loaded = await Promise.all(files.map(loadArticle));
-			const sorted = loaded.sort((a, b) => new Date(b.date) - new Date(a.date));
-			renderChips(uniqueSortedCategories(sorted));
-			applyFilter('', sorted);
-			wireFilterInteractions(sorted);
+			// Сохраняем порядок манифеста без сортировки по дате
+			renderChips(uniqueSortedCategories(loaded));
+			applyFilter('', loaded);
+			wireFilterInteractions(loaded);
 		} catch (err) {
 			console.error(err);
 			gridEl.innerHTML = '<div style="grid-column:1/-1;color:#9aa3ad">Ошибка загрузки данных. Попробуйте обновить страницу.</div>';
